@@ -1,0 +1,445 @@
+{
+  "status": "COMPLETE",
+  "method": "MO-LGA-RANCHOR",
+  "baseline": "MO-LGA-M11",
+  "rows": [
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "normal",
+      "mean": 74.2979842183978
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "overall",
+      "mean": 250.88104583778977
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "response",
+      "mean": 416.261708572756
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "I_plus",
+      "mean": 96.34421810087505
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "normal",
+      "mean": 64.34190720586669
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "overall",
+      "mean": 220.57176021392794
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "response",
+      "mean": 371.724768791299
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "I_plus",
+      "mean": 92.9412640539204
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "normal",
+      "mean": 60.03648134974258
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "overall",
+      "mean": 237.5860586127195
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "response",
+      "mean": 406.1192154056574
+    },
+    {
+      "shape": "rect",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "I_plus",
+      "mean": 81.43256074833596
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "normal",
+      "mean": 75.5515487569669
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "overall",
+      "mean": 250.55664036205002
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "response",
+      "mean": 423.55188772650257
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "I_plus",
+      "mean": 98.93869611986884
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "normal",
+      "mean": 56.68689914369027
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "overall",
+      "mean": 213.55207597455703
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "response",
+      "mean": 363.96215257070253
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "I_plus",
+      "mean": 96.18558703674819
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "normal",
+      "mean": 55.61980564504333
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "overall",
+      "mean": 234.4864957828243
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "response",
+      "mean": 405.24847597861435
+    },
+    {
+      "shape": "rect",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "I_plus",
+      "mean": 69.4663767306952
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "normal",
+      "mean": 73.70163552100132
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "overall",
+      "mean": 243.20019823445665
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "response",
+      "mean": 405.7155810314432
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79821,
+      "metric": "I_plus",
+      "mean": 89.04185938784703
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "normal",
+      "mean": 72.85392151867805
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "overall",
+      "mean": 216.3577753727979
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "response",
+      "mean": 356.72571307628874
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79822,
+      "metric": "I_plus",
+      "mean": 88.72440294917683
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "normal",
+      "mean": 85.96185750891634
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "overall",
+      "mean": 239.55756143647488
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "response",
+      "mean": 393.77902788913025
+    },
+    {
+      "shape": "exp",
+      "method": "M11",
+      "initializer": 79823,
+      "metric": "I_plus",
+      "mean": 85.88276393303232
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "normal",
+      "mean": 69.58708725367426
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "overall",
+      "mean": 236.59544863639502
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "response",
+      "mean": 403.4691206537874
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79821,
+      "metric": "I_plus",
+      "mean": 85.65307158035641
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "normal",
+      "mean": 67.50275736497095
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "overall",
+      "mean": 209.59523812737422
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "response",
+      "mean": 348.7401664115976
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79822,
+      "metric": "I_plus",
+      "mean": 91.53959432346775
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "normal",
+      "mean": 75.74869106298937
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "overall",
+      "mean": 237.08505846150425
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "response",
+      "mean": 396.67734743768904
+    },
+    {
+      "shape": "exp",
+      "method": "RANCHOR",
+      "initializer": 79823,
+      "metric": "I_plus",
+      "mean": 73.15178064784615
+    }
+  ],
+  "contrasts": [
+    {
+      "shape": "rect",
+      "contrast": "RANCHOR-M11",
+      "metric": "normal",
+      "mean": -3.6060397427688597,
+      "ci95": [
+        -7.438063066936949,
+        -0.2721947209053798
+      ],
+      "primary": false,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "rect",
+      "contrast": "RANCHOR-M11",
+      "metric": "overall",
+      "mean": -3.4812175150019624,
+      "ci95": [
+        -6.361302895125449,
+        -0.45464990223285906
+      ],
+      "primary": false,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "rect",
+      "contrast": "RANCHOR-M11",
+      "metric": "response",
+      "mean": -0.44772549796433336,
+      "ci95": [
+        -4.708630213122109,
+        4.301568699881707
+      ],
+      "primary": false,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "rect",
+      "contrast": "RANCHOR-M11",
+      "metric": "I_plus",
+      "mean": -2.042461005273078,
+      "ci95": [
+        -4.7184119916431815,
+        0.3510432378567075
+      ],
+      "primary": false,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "exp",
+      "contrast": "RANCHOR-M11",
+      "metric": "normal",
+      "mean": -6.559626288987038,
+      "ci95": [
+        -10.985653252744378,
+        -2.652846480810582
+      ],
+      "primary": false,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "exp",
+      "contrast": "RANCHOR-M11",
+      "metric": "overall",
+      "mean": -5.279929939485314,
+      "ci95": [
+        -8.59768364232079,
+        -1.8415553390753068
+      ],
+      "primary": false,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "exp",
+      "contrast": "RANCHOR-M11",
+      "metric": "response",
+      "mean": -2.444562497929375,
+      "ci95": [
+        -7.210896421719127,
+        2.825950306505774
+      ],
+      "primary": true,
+      "n_physical_seeds": 32
+    },
+    {
+      "shape": "exp",
+      "contrast": "RANCHOR-M11",
+      "metric": "I_plus",
+      "mean": -4.434859906128624,
+      "ci95": [
+        -7.543311215591173,
+        -1.7658349597924945
+      ],
+      "primary": true,
+      "n_physical_seeds": 32
+    }
+  ],
+  "freeze_sha256": "0237173abaca112df84904e63485e1008cd1c1c001f0a3097149ed7524687ec2",
+  "generated_sha256": "3a8d9a4c64a77ce3cd4c695c483508ef05b81654507fb29218fe89c90023ca6b",
+  "scope": "independent synthetic physical-seed cohort; no field inference",
+  "test_accessed": true
+}

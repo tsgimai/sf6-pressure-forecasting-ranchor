@@ -1,0 +1,1 @@
+See the repository root README for release scope, dependency setup, and replay commands. The original source assembly was local and its absolute-path provenance and unlicensed upstream LGA copy were omitted from this public release.

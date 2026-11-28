@@ -1,0 +1,9 @@
+branch,source,pressure_pa,six_hour
+normal,target,500081.3627764856,True
+normal,R,499988.4504931609,True
+normal,E1,499961.58760429564,True
+normal,E2,499946.06800553546,True
+removal,target,498506.5654624801,True
+removal,R,499178.3656528753,True
+removal,E1,499136.2613757786,True
+removal,E2,499082.4731948013,True

@@ -1,0 +1,42 @@
+{
+  "selection": {
+    "seed": 25611001,
+    "case": "nominal",
+    "case_id": 0,
+    "scenario": 4,
+    "duration": 6,
+    "total": 0.003,
+    "start": 166,
+    "offset": 1,
+    "origin": 167,
+    "phase": "ongoing",
+    "remaining": 5
+  },
+  "row": 37,
+  "condition_id": 1,
+  "base_pressure_pa": 500086.7463150808,
+  "target_pressure_pa": [
+    500081.3627764856,
+    498506.5654624801
+  ],
+  "saved_prediction_pa": {
+    "R": [
+      499988.4504931609,
+      499178.3656528753
+    ],
+    "E1": [
+      499961.58760429564,
+      499136.2613757786
+    ],
+    "E2": [
+      499946.06800553546,
+      499082.4731948013
+    ]
+  },
+  "target_contrast_pa": -1574.7973140054964,
+  "predicted_contrast_pa": {
+    "R": -810.08484028565,
+    "E1": -825.3262285170495,
+    "E2": -863.5948107341537
+  }
+}

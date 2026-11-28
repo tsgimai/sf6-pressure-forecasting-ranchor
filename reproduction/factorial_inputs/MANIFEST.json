@@ -1,0 +1,14 @@
+{
+  "files": {
+    "DEV.npz": "79cfed7632a55aef5b02465a82b903142bdd357602059b7efe77289efd7988ee",
+    "INITIAL_79821.pt": "a0970e7cab8fed8321c42c8f14dd642f8c644877a5a44f35cc88b453b02ea584",
+    "INITIAL_79822.pt": "8ab0ac6d11d9e978efbe2be6816a0392f156c4275a3b0d7285a29c15e53811e8",
+    "INITIAL_79823.pt": "76f17ae467b72d44b8f2d7a082762247fb81d172bb260a32e3515fd4362891bb",
+    "NORMALIZATION.json": "67c9022a789118050c5aa5c3c12a1e36f284a146baaa8bd8785f772fdd96ba87",
+    "REFERENCE_79821.npy": "437ba9376a22f243f39353503e5b6602a1249f1fb2efdeab9b593260fe4950dd",
+    "REFERENCE_79822.npy": "32637ea4091c889d9694c7debaf0db47037d283115dc4fa2807fa90d8fe81c57",
+    "REFERENCE_79823.npy": "982e5fc5eb13d948f211887e7b44afb774dba78d10295a40fe57fc99aa2c971a",
+    "TRAIN.npz": "ca10f4663644c09e055512181a1f685670dbf8849af477992757f38735ee1809"
+  },
+  "scope": "Saved TRAIN/DEV, full predictor initial states and reference scales for exact factorial continuation; pretraining is inherited, not rerun."
+}

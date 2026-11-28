@@ -1,0 +1,6 @@
+# Recorded computation environment; CPU execution. No automatic installation.
+numpy==2.4.6
+scipy==1.15.3
+torch==2.6.0+cu124
+# The +cu124 build string identifies the recorded PyTorch wheel; CUDA is disabled.
+# Use an appropriate PyTorch wheel index when manually provisioning this build.

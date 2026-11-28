@@ -1,0 +1,42 @@
+{
+  "repository": "dongbeank/LGA",
+  "commit": "b6bc25c17dfa8d7f0188607c381a65b2dbbdf2da",
+  "files": [
+    {
+      "path": "models/PatchTST.py",
+      "blob_sha": "7e2663b4eb34124916f9c45404e6fe20e819bf8e"
+    },
+    {
+      "path": "layers/PatchTST_backbone.py",
+      "blob_sha": "9f741dc968240ab04eeee564deabd279db35501e"
+    },
+    {
+      "path": "layers/PatchTST_layers.py",
+      "blob_sha": "11b5bd68a94c25cfcacf2e1eb0b469ae24342408"
+    },
+    {
+      "path": "layers/RevIN.py",
+      "blob_sha": "21402c1438452fb32a673ba3612a0f3c9136a5e1"
+    },
+    {
+      "path": "README.md",
+      "blob_sha": "3ebb020f8682a49b3cf5f4f9c07f2b21409dd1a2"
+    },
+    {
+      "path": "requirements.txt",
+      "blob_sha": "872171d36dca08fa28a4ea6c6bae44d56fd9e4c7"
+    },
+    {
+      "path": "scripts/ETTh1.sh",
+      "blob_sha": "8c9d15c7e0e24e651fee39c6d29ec1c634292dc6"
+    },
+    {
+      "path": "exp/exp_main.py",
+      "blob_sha": "d2a289fb53eb3d3349cf57aa90002d3a9ffb7c39"
+    },
+    {
+      "path": "run.py",
+      "blob_sha": "9ffaf6d6fe99a94701ada86415ad7ef1e2e9f544"
+    }
+  ]
+}

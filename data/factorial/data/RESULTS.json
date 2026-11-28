@@ -1,0 +1,337 @@
+{
+  "status": "FROZEN_FACTORIAL_COMPLETE",
+  "primary_population": "covered_all",
+  "group_means": [
+    {
+      "group": "M00",
+      "stratum": "covered_all",
+      "normal": 80.61314140719662,
+      "overall": 247.9454936449071,
+      "response": 403.5796910543692,
+      "I_plus": 108.76286523202245
+    },
+    {
+      "group": "M10",
+      "stratum": "covered_all",
+      "normal": 90.66478268119037,
+      "overall": 258.9932407906676,
+      "response": 413.9019685970911,
+      "I_plus": 110.20633116037561
+    },
+    {
+      "group": "M01",
+      "stratum": "covered_all",
+      "normal": 58.576588655824935,
+      "overall": 254.88333079462575,
+      "response": 458.8037235277951,
+      "I_plus": 69.84511945823253
+    },
+    {
+      "group": "M11",
+      "stratum": "covered_all",
+      "normal": 62.13344989773135,
+      "overall": 234.62390892610136,
+      "response": 404.06830331867627,
+      "I_plus": 82.59013115125049
+    }
+  ],
+  "primary_contrasts": [
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M10",
+      "metric": "I_plus",
+      "mean": -27.616200009125137,
+      "low": -34.173164168620026,
+      "high": -21.470091002035076,
+      "level": 0.975,
+      "primary": true,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "interaction",
+      "metric": "response",
+      "mean": -65.0576977518408,
+      "low": -71.90047839939128,
+      "high": -58.386545380491874,
+      "level": 0.975,
+      "primary": true,
+      "physical_seeds": 32
+    }
+  ],
+  "all_primary_population_contrasts": [
+    {
+      "stratum": "covered_all",
+      "contrast": "M10-M00",
+      "metric": "normal",
+      "mean": 10.051641273993738,
+      "low": 7.029361828053518,
+      "high": 13.640720657990839,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M10-M00",
+      "metric": "overall",
+      "mean": 11.047747145760482,
+      "low": 8.04290954402074,
+      "high": 14.081101472028624,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M10-M00",
+      "metric": "response",
+      "mean": 10.322277542721906,
+      "low": 7.063663853538759,
+      "high": 13.722274003461175,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M10-M00",
+      "metric": "I_plus",
+      "mean": 1.4434659283531799,
+      "low": -1.7472537778390334,
+      "high": 4.7215393665122045,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M01",
+      "metric": "normal",
+      "mean": 3.5568612419064167,
+      "low": -0.5236688926322977,
+      "high": 8.083004352261481,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M01",
+      "metric": "overall",
+      "mean": -20.259421868524417,
+      "low": -23.572441531372128,
+      "high": -16.76766404745367,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M01",
+      "metric": "response",
+      "mean": -54.7354202091189,
+      "low": -59.57663721544267,
+      "high": -50.16719348382271,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M01",
+      "metric": "I_plus",
+      "mean": 12.745011693017947,
+      "low": 9.389910908272205,
+      "high": 16.47279201326671,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M01-M00",
+      "metric": "normal",
+      "mean": -22.0365527513717,
+      "low": -33.11839897983587,
+      "high": -12.54599157748951,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M01-M00",
+      "metric": "overall",
+      "mean": 6.937837149718697,
+      "low": -3.2159453542033094,
+      "high": 16.222099760082116,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M01-M00",
+      "metric": "response",
+      "mean": 55.22403247342591,
+      "low": 45.097357712679425,
+      "high": 64.99629702772188,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M01-M00",
+      "metric": "I_plus",
+      "mean": -38.9177457737899,
+      "low": -48.68522048596892,
+      "high": -30.221694743941853,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M10",
+      "metric": "normal",
+      "mean": -28.53133278345902,
+      "low": -36.3869383352589,
+      "high": -21.196601803187914,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M10",
+      "metric": "overall",
+      "mean": -24.369331864566202,
+      "low": -30.9083266797185,
+      "high": -17.844269303368115,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M10",
+      "metric": "response",
+      "mean": -9.833665278414893,
+      "low": -17.747276350396458,
+      "high": -1.9213399915059708,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M10",
+      "metric": "I_plus",
+      "mean": -27.616200009125137,
+      "low": -34.173164168620026,
+      "high": -21.470091002035076,
+      "level": 0.975,
+      "primary": true,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M00",
+      "metric": "normal",
+      "mean": -18.479691509465283,
+      "low": -26.206935450331777,
+      "high": -11.5380546497834,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M00",
+      "metric": "overall",
+      "mean": -13.32158471880572,
+      "low": -21.065318055275366,
+      "high": -5.980065097482027,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M00",
+      "metric": "response",
+      "mean": 0.48861226430701343,
+      "low": -7.937335026441344,
+      "high": 8.754593929138261,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "M11-M00",
+      "metric": "I_plus",
+      "mean": -26.172734080771956,
+      "low": -32.64912185821664,
+      "high": -20.44776369240567,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "interaction",
+      "metric": "normal",
+      "mean": -6.494780032087318,
+      "low": -12.80897447809065,
+      "high": -0.15304923957622502,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "interaction",
+      "metric": "overall",
+      "mean": -31.307169014284895,
+      "low": -35.76854019590848,
+      "high": -26.14252560083057,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "interaction",
+      "metric": "response",
+      "mean": -65.0576977518408,
+      "low": -71.90047839939128,
+      "high": -58.386545380491874,
+      "level": 0.975,
+      "primary": true,
+      "physical_seeds": 32
+    },
+    {
+      "stratum": "covered_all",
+      "contrast": "interaction",
+      "metric": "I_plus",
+      "mean": 11.30154576466477,
+      "low": 6.263381343801847,
+      "high": 17.013313776396593,
+      "level": 0.95,
+      "primary": false,
+      "physical_seeds": 32
+    }
+  ],
+  "averaging": "errors averaged over three fitted models, not prediction ensemble",
+  "ci_scope": "conditional on fixed models; primary two Bonferroni 97.5%, remaining descriptive 95%",
+  "new_models": 6,
+  "reused_models": 6,
+  "physical_seeds": 32,
+  "no_model_reselection": true,
+  "field_evidence": false,
+  "freeze_sha256": "c2abdca9030a8f8936c5a610bf45f1f69c4965ef621f93084c61a72ebf90a7c4",
+  "data_sha256": "6e448925c33133897415041bc8590dfb9367c4fdd531a9215bbfe9bfea514546"
+}

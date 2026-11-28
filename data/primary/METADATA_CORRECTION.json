@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE",
+  "scope": "metadata-only correction; data, predictions, metrics and frozen inputs unchanged",
+  "field": "test_accessed",
+  "old_values": {
+    "GENERATED.json": false,
+    "PREDICTIONS_COMPLETE.json": false,
+    "RESULTS_INDEPENDENT.json": false
+  },
+  "new_value": true,
+  "reason": "The independent synthetic confirmation cohort was generated and evaluated; the prior false flag was inherited from the training-stage convention and was inaccurate for these evaluation artifacts.",
+  "result_sha256": "1cb8012577afcaa25fa9183fcd5272a147c0ec5adefb3507ae4b9934be5878f1",
+  "generated_sha256": "9a448e0459f9ec3c7ee5c3f457916f24d32fcf096ac44140ff571c3c4883772f"
+}

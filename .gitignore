@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.log
+smoke_run/
+paper_recipe_run/

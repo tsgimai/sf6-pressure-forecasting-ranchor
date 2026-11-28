@@ -1,0 +1,10 @@
+selector,family,endpoint,mean_pa
+fixed6,R,stress3_main,322.19967920877
+fixed6,E1,stress3_main,313.86923077898734
+fixed6,E2,stress3_main,311.60162889857867
+fixed6,R,continuous_covered_dirty,60.90945194542882
+fixed6,E1,continuous_covered_dirty,50.41770890141704
+fixed6,E2,continuous_covered_dirty,50.57767123121272
+fixed6,R,continuous_nonlinear_dirty,345.9999816046641
+fixed6,E1,continuous_nonlinear_dirty,343.8744879640634
+fixed6,E2,continuous_nonlinear_dirty,336.6381687981364

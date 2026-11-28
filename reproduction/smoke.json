@@ -1,0 +1,21 @@
+{
+  "mode":"smoke",
+  "pretrain_epochs":1,
+  "reference_epochs":1,
+  "continuation_epochs":2,
+  "max_batches_per_epoch":1,
+  "initialization_seeds":[79821],
+  "kappa_grid":[0,0.25],
+  "covered_cases":"nominal_only",
+  "test_cases":"all",
+  "train_physical_seeds":[9961001,1],
+  "dev_physical_seeds":[9971001,1],
+  "test_D_physical_seeds":[90611001,1],
+  "test_E_physical_seeds":[90621001,1],
+  "matching_reference_mode":"fitted",
+  "upper_budget_mode":"max_dev_smoke_only",
+  "bootstrap_draws":50,
+  "bootstrap_rng_D":26610999,
+  "bootstrap_rng_E":27611999,
+  "purpose":"Reduced execution witness only; one physical TEST seed supplies no scientific uncertainty estimate. Smoke budget/epochs are not paper protocol."
+}

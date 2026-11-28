@@ -1,0 +1,40 @@
+{
+  "R_prediction_exact": true,
+  "E1_prediction_exact": true,
+  "E2_prediction_exact": true,
+  "six_hour_target_exact": true,
+  "source_hashes_unchanged": true,
+  "pdf_pages": 1,
+  "dimensions_inches": [
+    7.160000271267361,
+    4.649999830457899
+  ],
+  "vector_only_no_embedded_images": true,
+  "text_extractable": true,
+  "no_new_model_execution": true,
+  "no_new_random_draws": true,
+  "extracted_text_characters": 593,
+  "font_resources": [
+    {
+      "basefont": "CZRBLR+STIXGeneral-Regular",
+      "extension": "ttf",
+      "type": "Type0"
+    },
+    {
+      "basefont": "FTXWZA+STIXGeneral-Italic",
+      "extension": "ttf",
+      "type": "Type0"
+    },
+    {
+      "basefont": "GYKUUQ+STIXSizeTwoSym-Regular",
+      "extension": "ttf",
+      "type": "Type0"
+    },
+    {
+      "basefont": "FHXFSG+TimesNewRomanPSMT",
+      "extension": "ttf",
+      "type": "Type0"
+    }
+  ],
+  "scope": "Bounded snapshot equality, source-hash and export inspection; execution flags describe this plotting workflow, not an independent experiment audit."
+}

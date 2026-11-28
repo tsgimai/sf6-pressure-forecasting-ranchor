@@ -1,0 +1,13 @@
+selector,candidate,control,endpoint,seed,difference_pa
+dev,R,E1,response_main,79821,-25.108918200679994
+dev,R,E1,response_main,79822,-50.041223888836974
+dev,R,E1,response_main,79823,-30.988737228020618
+dev,R,E2,response_main,79821,-41.51323206752582
+dev,R,E2,response_main,79822,-61.155696404560366
+dev,R,E2,response_main,79823,-43.447501814040365
+fixed6,R,E1,response_main,79821,45.190023378655454
+fixed6,R,E1,response_main,79822,-65.20858883780451
+fixed6,R,E1,response_main,79823,-68.38174670296738
+fixed6,R,E2,response_main,79821,28.78570951180963
+fixed6,R,E2,response_main,79822,-31.34084614111552
+fixed6,R,E2,response_main,79823,-56.57095440659275

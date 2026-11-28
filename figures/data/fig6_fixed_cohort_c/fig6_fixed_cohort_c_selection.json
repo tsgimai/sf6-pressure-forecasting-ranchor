@@ -1,0 +1,149 @@
+{
+  "selection_rule": "First seed; nominal; duration 6 h, magnitude 0.003; earliest ongoing origin with >=1 input spike; first nonzero archived condition; fixed6 initializer 79821.",
+  "row_index_zero_based": 37,
+  "record_index_zero_based": 0,
+  "metadata": {
+    "seed": 25611001,
+    "case": "nominal",
+    "case_id": 0,
+    "scenario": 4,
+    "duration": 6,
+    "total": 0.003,
+    "start": 166,
+    "offset": 1,
+    "origin": 167,
+    "phase": "ongoing",
+    "remaining": 5
+  },
+  "measurement_schedule": {
+    "starts": [
+      16,
+      36,
+      40,
+      48,
+      52,
+      64,
+      96,
+      124,
+      128,
+      156,
+      172,
+      196,
+      232,
+      264,
+      276,
+      296,
+      300,
+      340,
+      348,
+      352,
+      368,
+      388,
+      408,
+      412
+    ],
+    "signs": [
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      1
+    ],
+    "rng_seed": 26312001,
+    "independent_of_event_start": true
+  },
+  "condition_id": 1,
+  "condition_amplitude_pa": 500.0,
+  "condition_duration_h": 1,
+  "conditions": [
+    [
+      0.0,
+      0
+    ],
+    [
+      500.0,
+      1
+    ],
+    [
+      500.0,
+      2
+    ],
+    [
+      500.0,
+      3
+    ],
+    [
+      1000.0,
+      1
+    ],
+    [
+      1000.0,
+      2
+    ],
+    [
+      1000.0,
+      3
+    ]
+  ],
+  "models": [
+    {
+      "id": "R_fixed6_79821",
+      "sha256": "bc4a73c5794b900475e0dd30707c206cb3b802229f834b6ebd9fb249a4dc43e7",
+      "epoch": 6
+    },
+    {
+      "id": "E1_fixed6_79821",
+      "sha256": "354f2c8e5c4779f8359e84b76997852268d648975ad85a74ecff27f25dc2ef2a",
+      "epoch": 6
+    },
+    {
+      "id": "E2_fixed6_79821",
+      "sha256": "c3b527bd18f2b0c5969a521d573c637cedecdcf87288b93a78b76864e40d328d",
+      "epoch": 6
+    }
+  ],
+  "forecast_horizon_h": 6,
+  "target_component_index_zero_based": 2,
+  "history_hours": 16,
+  "spike_hours_in_input": [
+    156
+  ],
+  "simulation_only": true,
+  "new_test": false,
+  "new_training": false,
+  "new_inference": false,
+  "new_random_draws": false,
+  "noise_reconstruction": "Exact saved measurement_schedule and pure archived CONDS/errors body; no schedule generation.",
+  "source_hashes": {
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/TEST_TARGET_META.npz": "9b2544c26ca50ebf1b3759f0f8495a852f83d8f9b71da5722d2760e68d5122ad",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/TEST_RAW_TRUTH_ONLY.npz": "dda6d9ec383e7cbc29d2886d4c8e5830790b11a21f6ef781583ab43693df2cdd",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/TEST_RECORD_META_TRUTH_ONLY.json": "404a6815a6e5c76fce720bb62cba64815583cf2749ed3702541b5c4861b2af63",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/FROZEN_BEFORE_NEW_TEST.json": "845f350ab933e0539e17b9fbe1604bcfeeb8cfb652888890f5f14d7090fb23a0",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/R_fixed6_79821/EVENT_PREDICTIONS.npz": "8c52005c0e0dbb84dc2a97ff6fbc962ef612f2a21923e802a46017346d310097",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/E1_fixed6_79821/EVENT_PREDICTIONS.npz": "9e7b318c5fcc5bbaa194f5a824277fe5edd79c22f2f2ce201a33c8793e87422c",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirmation/E2_fixed6_79821/EVENT_PREDICTIONS.npz": "735448c72b098a8bad60f822d2dee5e38b3c460711081e9a4c23ce4cb78004af",
+    "research-workflow/sf6_lga_joint_consistency_20261121/run_joint.py": "c976a37b8337c3af316972856a819ec6c53b8ae8c91f263ade28279756371a8f",
+    "research-workflow/sf6_eval_supervision_control_20261123/confirm_control.py": "21afda6eb1c45afb20a52022a43fae76c526d88604150c9b12822f53e5677f0a"
+  },
+  "snapshot_sha256": "b0fe7a44f682c5fb39956d6dc4c4e1c7020a3987fab4ecfdedf62af7429ee36e",
+  "noise_excerpt_sha256": "f7193425545b3a6d05c31d2127bb5ef75bdc3dffe1a43f43ea12de120c6c9959"
+}
